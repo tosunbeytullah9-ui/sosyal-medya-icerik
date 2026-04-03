@@ -1,0 +1,25 @@
+# Model
+model: "claude-haiku-4-5-20251001"
+max_tokens: 4096
+
+# Content niche
+niche: "athletic performance, speed, explosiveness, injury prevention, football performance"
+target_audience: "young male athletes, football players, high school and college level"
+tone: "direct, confident, slightly aggressive, athlete voice"
+persona: "professional football running back sharing hard-won lessons"
+
+# Pipeline parameters
+num_posts: 5
+slides_per_post: 8
+num_hashtags: 15
+personal_voice_percent: 30
+score_threshold: 70
+max_hook_rewrites: 2
+
+# Output
+output_file: "content-output.json"
+dated_output: true
+
+# Retry
+max_retries: 3
+retry_delay_seconds: 2
